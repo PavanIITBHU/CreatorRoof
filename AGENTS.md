@@ -1,0 +1,12 @@
+# CreatorRoof development instructions
+- Founder is non-technical; use plain English, explain practical consequences, and distinguish real functionality from simulation.
+- Read README.md and relevant docs before implementation. Preserve existing working code and scope; inspect Git status first.
+- SuperProfile is the sole functional benchmark. Build independently with original visual design, copy, assets and code; no exact UI clone.
+- Implement in phases, but keep the full feature parity backlog. Do not silently remove scope.
+- Use authorized official APIs, consent-based interactions, tenant isolation, rate limits and messaging eligibility. Do not scrape, ask for Instagram passwords, or send unsolicited DMs.
+- Start with the next milestone in PROJECT_STATUS.md. Prefer reversible choices; state assumptions. Keep founder-owned infrastructure and source control.
+- Never store secrets in source control; use environment variables and an example file with placeholders. Never ask the founder to paste production tokens into chat.
+- Test applicable behavior (including tenant permissions, error paths and duplicate delivery) before claiming success. Do not claim external APIs, payments or deployments work without verification.
+- Maintain PROJECT_STATUS.md and DECISIONS.md after meaningful changes. Record setup instructions, migrations, tests, deployment and rollback in README/OPERATIONS.
+- Do not purchase, register paid services, publish publicly or take irreversible actions without founder authorization. Private prototypes may be iterated within the agreed scope.
+- Flag external approval dependencies early; continue independent tasks while waiting.
