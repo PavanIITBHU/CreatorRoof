@@ -1,0 +1,6 @@
+# Founder-friendly operations and maintenance
+Before paid launch: define uptime and error alerts, backups with retention and periodic restore tests, staging, incident owner, support channel, deployment rollback, privacy/data deletion process and documentation. Configure real monitoring rather than promising unattended assistant support.
+Daily/weekly check: uptime, failed automation counts and queue backlog, expired connections, payment reconciliation, database capacity, support requests, service costs. Alert on meaningful failures, never expose sensitive logs publicly.
+Incident: pause affected automation if needed; preserve logs; identify scope; notify impacted users appropriately; diagnose in staging; fix/test; deploy or rollback; verify recovery; record root cause and corrective actions. Restore backups only after assessing data loss impact.
+Founder can ask Codex: “Users cannot connect Instagram. Inspect logs and current code, explain impact in simple English, fix safely, test and report remaining risks.” Provide account access through secure means, not credentials in chat.
+Keep source, domain, hosting, database, payment accounts owned by founder. Document how a human developer can take over. Qualified technical support becomes important as customer dependencies grow.
